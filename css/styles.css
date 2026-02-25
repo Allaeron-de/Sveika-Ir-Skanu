@@ -319,6 +319,7 @@ footer button:hover{
     display: flex;
     font-size: 0.3vh;
     -webkit-text-stroke: 0.3vh rgb(0, 0, 0);
+    paint-order: stroke fill;
     gap: 1.3vh;
 }
 .soc[name="Facebook"]{
@@ -330,6 +331,7 @@ footer button:hover{
 }
 .soc a{
     -webkit-text-stroke: 0.2vh rgb(0, 0, 0);
+    paint-order: stroke fill;
     color: White;
     text-decoration: none;
 }
@@ -483,6 +485,7 @@ textarea{
     font-family: Arial, Helvetica, sans-serif;
     font-size: 5.2vh;
     -webkit-text-stroke: 0.3vh rgb(41, 159, 37);
+    paint-order: stroke fill;
     color: white;
 }
 main{
